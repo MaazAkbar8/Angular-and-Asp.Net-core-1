@@ -1,0 +1,6 @@
+@todoApp.Server_HostAddress = http://localhost:5145
+
+GET {{todoApp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
